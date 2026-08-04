@@ -24,7 +24,7 @@
     "tags": ["benchmarking", "GPU", "ChIMES"]
   },
   {
-    "name": "D-Optimal Active Learning for ChIMES UQ",
+    "name": "D-Optimality Active Learning for ChIMES UQ",
     "description": "D-optimality-based active learning driver for uncertainty quantification within ChIMES interatomic potential training.",
     "url": "https://github.com/S-A-Almohri/al_driver-MyLLfork/tree/feature-branch",
     "tags": ["active learning", "uncertainty quantification", "ChIMES"]
